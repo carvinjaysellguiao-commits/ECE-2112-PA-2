@@ -70,6 +70,10 @@ This cell calculates the mean of all elements in the array.
 above_mean = square[square > square_mean]
 ```
 This cell filters values strictly greater than the computed mean.
+<br>
+
+Thank you for Reading!
+To download and check the exact file. kindly proceed here: [Programming Assignment 2](ECE_2112_PA_2.ipynb). Thanks!
 #### README File Version History:**
 <br>
 August 27, 2026 - Initial README Upload and Draft
