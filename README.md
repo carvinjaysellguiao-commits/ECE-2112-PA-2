@@ -1,5 +1,7 @@
 # ECE-2112-PA-2
 Made by: Carvin Jaysell D. Guiao | 2ECE-D
+<br>
+This project implements a simple data processing system in Python using NumPy. It demonstrates structured data manipulation, transformation, and visualization using a modular notebook format in Google Colab.
 
 ## A. Reproducible Normalization Problem
 The objective of this problem is to generate a reproducible NumPy array and apply normalization using vectorized operations. It aims to demonstrate the ability to compute the mean and standard deviation of an array and transform the data such that the resulting normalized array has a mean of approximately zero and a standard deviation of approximately one.
@@ -73,7 +75,8 @@ This cell filters values strictly greater than the computed mean.
 <br>
 
 Thank you for Reading!
-To download and check the exact file. kindly proceed here: [Programming Assignment 2](ECE_2112_PA_2.ipynb). Thanks!
+<br>
+To download and check the exact file, kindly proceed here: [Programming Assignment 2](ECE_2112_PA_2.ipynb). Thanks!
 #### README File Version History:**
 <br>
 August 27, 2026 - Initial README Upload and Draft
